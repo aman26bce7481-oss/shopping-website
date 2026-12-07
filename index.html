@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NOIR / Modern essentials</title>
+  <link rel="stylesheet" href="/theme.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/app.js" defer></script>
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="container nav"><button class="icon-btn mobile-menu" aria-label="Menu">☰</button><a class="logo" href="/">NOIR/</a>
+      <div class="nav-links"><a href="/shop?category=Men">Men</a><a href="/shop?category=Women">Women</a><a href="/shop?category=New Arrivals">New arrivals</a><a href="/shop">Collections</a></div>
+      <div class="nav-actions">
+        <form id="search-form" class="hide-mobile"><input id="search-input" class="field" style="padding:8px 10px;width:150px" placeholder="Search"></form><a class="icon-btn" href="/wishlist" aria-label="Wishlist">♡</a><a class="icon-btn" href="/account" aria-label="Account">◯</a><a class="icon-btn" href="/cart" aria-label="Cart">▢<span class="badge" data-cart-count hidden>0</span></a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="eyebrow">Autumn / Winter 2025</div>
+        <h1>Define your<br>own uniform.</h1>
+        <p>Modern essentials designed for those who move differently. Considered silhouettes, quietly confident materials.</p>
+        <div class="flex gap-3 mt-7"><a class="btn btn-light" href="/shop">Shop now</a><a class="btn" href="#collection">Explore collection</a></div>
+      </div>
+    </section>
+    <section class="section container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Browse by edit</div>
+          <h2>Find your form</h2>
+        </div><a class="muted text-sm" href="/shop">View all →</a>
+      </div>
+      <div class="category-grid"><a class="category-card" href="/shop?category=Outerwear"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" alt="Outerwear">
+          <div>Outerwear</div>
+        </a><a class="category-card" href="/shop?category=Tops"><img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=800&q=80" alt="Tops">
+          <div>Tops</div>
+        </a><a class="category-card" href="/shop?category=Bottoms"><img src="https://images.unsplash.com/photo-1506629905607-d9b1c24d4e1e?auto=format&fit=crop&w=800&q=80" alt="Bottoms">
+          <div>Bottoms</div>
+        </a><a class="category-card" href="/shop?category=Accessories"><img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=800&q=80" alt="Accessories">
+          <div>Accessories</div>
+        </a></div>
+    </section>
+    <section class="section container">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">Just in</div>
+          <h2>New arrivals</h2>
+        </div><a class="muted text-sm" href="/shop?category=New Arrivals">Shop new →</a>
+      </div>
+      <div class="product-grid" data-products></div>
+    </section>
+    <section class="section container" id="collection">
+      <div class="editorial"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1100&q=85" alt="The movement collection">
+        <div class="editorial-copy">
+          <div class="eyebrow">The movement collection</div>
+          <h2>Made to<br>go further.</h2>
+          <p class="prose">A study in utility and ease. Technical layers meet soft tailoring in a palette built for every horizon.</p><a class="btn mt-8 w-max" href="/shop">Discover the edit</a>
+        </div>
+      </div>
+    </section>
+    <section class="newsletter">
+      <div class="container">
+        <div class="eyebrow">The noir journal</div>
+        <h2 class="text-4xl mt-3">Stay ahead of the trends.</h2>
+        <p class="muted mt-3">New releases, thoughtful stories, no noise.</p>
+        <form><input class="field" type="email" placeholder="Your email address" required><button class="btn btn-light" type="submit">Subscribe</button></form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo text-white">NOIR/</div>
+        <p class="mt-4">Quietly considered clothing for modern living.</p>
+      </div>
+      <div>
+        <h4>Shop</h4><a href="/shop">All products</a><a href="/shop?category=New Arrivals">New arrivals</a><a href="/wishlist">Wishlist</a>
+      </div>
+      <div>
+        <h4>Help</h4><a href="/account">Your account</a><a href="/checkout">Shipping & returns</a><a href="/account">Contact</a>
+      </div>
+      <div>
+        <h4>Follow</h4><a href="#">Instagram</a><a href="#">Pinterest</a><a href="#">TikTok</a>
+      </div>
+    </div>
+    <div class="container border-t border-[#292929] pt-5">© 2025 NOIR/ — Privacy · Terms</div>
+  </footer>
+</body>
+
+</html>
